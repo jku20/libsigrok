@@ -520,6 +520,12 @@ src_libdrivers_la_SOURCES += \
 	src/hardware/korad-kaxxxxp/protocol.c \
 	src/hardware/korad-kaxxxxp/api.c
 endif
+if HW_LAFT
+src_libdrivers_la_SOURCES += \
+	src/hardware/laft/protocol.h \
+	src/hardware/laft/protocol.c \
+	src/hardware/laft/api.c
+endif
 if HW_LASCAR_EL_USB
 src_libdrivers_la_SOURCES += \
 	src/hardware/lascar-el-usb/protocol.h \
